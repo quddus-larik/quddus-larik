@@ -7,7 +7,7 @@ I love turning ideas into interactive digital experiences and continuously impro
 <br />
 
 I'm currently working on Backend AI Engineering <br />
-I'm looking to collaborate on Software Optimization <br />
+I'm looking to collaborate on Frontend Optimization <br />
 I'm looking for help with AI integrated Projects.<br />
 I'm currently learning Frontend System Design, API Design, and Backend Optimization.
 
