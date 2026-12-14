@@ -44,4 +44,4 @@ I enjoy story-driven, action, and multiplayer games. Currently, I’m playing mu
 
 Englich | Urdu | Sindhi
 
-[![roadmap.sh](https://roadmap.sh/card/wide/68976299614598977e51dae5?variant=dark&roadmaps=system-design%2Cdevops%2Creact-native%2Capi-design)](https://roadmap.sh)
+[![roadmap.sh](https://roadmap.sh/card/wide/68976299614598977e51dae5?variant=dark&roadmaps=%2Ctypescript%2Capi-design%2Csystem-design)](https://roadmap.sh)
