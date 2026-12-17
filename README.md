@@ -1,14 +1,6 @@
 <h1><tt>-About💫Me-</tt></h1>
-I’m Abdul Quddus, a passionate Typescript Developer with a focus on building clean, efficient, and user-friendly web applications and native plateforms using javascript and typescript.
+I’m Abdul Quddus, a passionate Forward Deployment Enigneer with a focus on building clean, efficient, and customer-friendly applications and native plateforms.
 I love turning ideas into interactive digital experiences and continuously improving my skills by exploring new technologies.
-
-<br />
-<br />
-
-I'm currently working on Backend AI Engineering <br />
-I'm looking to collaborate on Frontend Optimization <br />
-I'm looking for help with AI integrated Projects.<br />
-I'm currently learning Frontend System Design, API Design, and Backend Optimization.
 
 
 <br />
