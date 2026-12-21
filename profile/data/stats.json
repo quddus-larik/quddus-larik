@@ -15,79 +15,15 @@
     },
     {
       "year": 2026,
-      "count": 2039
+      "count": 2041
     }
   ],
   "oss": {
-    "opened": 22,
-    "merged": 20,
-    "repoCount": 8,
-    "top": [
-      {
-        "name": "llabsic/Quizily",
-        "url": "https://github.com/llabsic/Quizily",
-        "owner": "llabsic",
-        "prs": 11,
-        "merged": 10
-      },
-      {
-        "name": "Biazhem/Hospital-Management-System-JavaSwing",
-        "url": "https://github.com/Biazhem/Hospital-Management-System-JavaSwing",
-        "owner": "Biazhem",
-        "prs": 2,
-        "merged": 2
-      },
-      {
-        "name": "devs-abubakar/fullstack-todo",
-        "url": "https://github.com/devs-abubakar/fullstack-todo",
-        "owner": "devs-abubakar",
-        "prs": 2,
-        "merged": 2
-      },
-      {
-        "name": "emmabostian/developer-portfolios",
-        "url": "https://github.com/emmabostian/developer-portfolios",
-        "owner": "emmabostian",
-        "prs": 2,
-        "merged": 2
-      },
-      {
-        "name": "llabsic/demo-repo",
-        "url": "https://github.com/llabsic/demo-repo",
-        "owner": "llabsic",
-        "prs": 2,
-        "merged": 1
-      },
-      {
-        "name": "DavidHDev/react-bits",
-        "url": "https://github.com/DavidHDev/react-bits",
-        "owner": "DavidHDev",
-        "prs": 1,
-        "merged": 1
-      },
-      {
-        "name": "devs-abubakar/studyPdf.ai",
-        "url": "https://github.com/devs-abubakar/studyPdf.ai",
-        "owner": "devs-abubakar",
-        "prs": 1,
-        "merged": 1
-      },
-      {
-        "name": "is-a-dev/register",
-        "url": "https://github.com/is-a-dev/register",
-        "owner": "is-a-dev",
-        "prs": 1,
-        "merged": 1
-      }
-    ],
-    "orgs": [
-      "llabsic",
-      "Biazhem",
-      "devs-abubakar",
-      "emmabostian",
-      "DavidHDev",
-      "is-a-dev"
-    ]
+    "opened": 0,
+    "merged": 0,
+    "repoCount": 0,
+    "top": [],
+    "orgs": []
   },
   "wakatime": {
     "hours": 2123,
@@ -160,16 +96,16 @@
   "followers": 40,
   "following": 30,
   "allTime": {
-    "contributions": 2345,
-    "commits": 2248,
+    "contributions": 2347,
+    "commits": 2250,
     "prs": 53,
     "issues": 7,
     "reviews": 5,
     "restricted": 936
   },
   "recent": {
-    "contributions": 2105,
-    "commits": 2020,
+    "contributions": 2107,
+    "commits": 2022,
     "prs": 52,
     "issues": 5,
     "reviews": 5,
@@ -317,7 +253,7 @@
       },
       {
         "date": "2026-01-18",
-        "contributionCount": 19,
+        "contributionCount": 20,
         "weekday": 0
       },
       {
@@ -327,7 +263,7 @@
       },
       {
         "date": "2026-01-20",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -347,12 +283,12 @@
       },
       {
         "date": "2026-01-24",
-        "contributionCount": 17,
+        "contributionCount": 18,
         "weekday": 6
       },
       {
         "date": "2026-01-25",
-        "contributionCount": 11,
+        "contributionCount": 10,
         "weekday": 0
       },
       {
@@ -362,12 +298,12 @@
       },
       {
         "date": "2026-01-27",
-        "contributionCount": 16,
+        "contributionCount": 17,
         "weekday": 2
       },
       {
         "date": "2026-01-28",
-        "contributionCount": 12,
+        "contributionCount": 11,
         "weekday": 3
       },
       {
@@ -1977,12 +1913,12 @@
       },
       {
         "date": "2026-12-16",
-        "contributionCount": 16,
+        "contributionCount": 17,
         "weekday": 3
       },
       {
         "date": "2026-12-17",
-        "contributionCount": 50,
+        "contributionCount": 49,
         "weekday": 4
       },
       {
@@ -2002,7 +1938,7 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 37,
+        "contributionCount": 39,
         "weekday": 1
       }
     ],
@@ -2180,7 +2116,7 @@
         ]
       },
       {
-        "weight": 47,
+        "weight": 49,
         "edges": [
           {
             "size": 107668,
@@ -2476,9 +2412,9 @@
     ]
   },
   "repos": {
-    "total": 35,
+    "total": 26,
     "public": 26,
-    "private": 9,
+    "private": 0,
     "stars": 13,
     "forks": 1,
     "publicLanguages": [
