@@ -21,7 +21,7 @@ function draw(yr) {
   if (growth && growth > 1) b += anim(text(P, P + 30 + 96 + 56, `${growth}x more than ${first.year}`, { f: "mono", size: 12, fill: C.sub }), "rise");
 
   // area chart on the right half: line draws, area fades in after, points pop
-  const cx0 = 380, top = P + 48, cw = w - cx0 - P, ch = h - top - R.pad - 34;
+  const cx0 = 380, top = P + 56, cw = w - cx0 - P, ch = h - top - R.pad - 34;
   const max = Math.max(...yr.map((y) => y.count), 1);
   const pts = yr.map((y, i) => [cx0 + (i / (yr.length - 1)) * cw, top + ch - (y.count / max) * ch]);
   // smooth with a monotone-ish cardinal curve
@@ -43,7 +43,7 @@ function draw(yr) {
 
   const decor =
     deco(shapes.blob(w - 40, 60, 120, PAL.orange, 0.7), "fade", 0) +
-    deco(shapes.sparkle(w - 52, 58, 28, PAL.blue), "spin", 0.3, true) +
+    deco(shapes.sparkle(w - 52, 44, 20, PAL.blue), "spin", 0.3, true) +
     deco(shapes.sparkle(cx0 - 44, h - 52, 12, PAL.ink), "spin", 0.45) +
     deco(shapes.dots(w - 150, 30, 4, 3, 14, PAL.ink, 2, 0.25), "fade", 0.3) +
     shapes.grain(w, h, 0.07);
