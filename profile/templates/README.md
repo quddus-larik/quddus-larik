@@ -4,6 +4,6 @@
 
 <div align="center"><!-- tiles: hero --></div>
 
-<div align="center"><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: now --><!-- tiles: career --><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: h-shipped --><!-- tiles: shipped --></div>
+<div align="center"><!-- tiles: stats --><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: now --><!-- tiles: career --><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: h-shipped --><!-- tiles: shipped --></div>
 
 <div align="center"><!-- tiles: footer --><!-- tiles: cta --></div>
