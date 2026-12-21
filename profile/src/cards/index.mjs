@@ -2,7 +2,6 @@
 // `group` ties tiles into one README row-set; `slot` is the README width (see kit.mjs).
 import * as hero from "./hero.mjs";
 import * as languages from "./languages.mjs";
-import * as wakatime from "./wakatime.mjs";
 import * as history from "./history.mjs";
 import * as oss from "./oss.mjs";
 import * as nowCard from "./now.mjs";
@@ -11,6 +10,6 @@ import * as education from "./education.mjs";
 import * as lists from "./lists.mjs";
 import * as footer from "./footer.mjs";
 
-export const MODULES = [hero, languages, wakatime, history, oss, nowCard, experience, education, lists, footer];
+export const MODULES = [hero, languages, history, oss, nowCard, experience, education, lists, footer];
 
 export const allTiles = (ctx) => MODULES.flatMap((m) => m.tiles(ctx));

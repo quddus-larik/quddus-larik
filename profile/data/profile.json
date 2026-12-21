@@ -192,10 +192,7 @@
     "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
   },
   "now": "Building customer-ready full-stack products, APIs, and open-source tools.",
-  "wakatime": {
-    "user": null,
-    "url": null
-  },
+  "wakatime": null,
   "linkedin": {
     "experience": "https://www.linkedin.com/in/quddus-larik/details/experience/",
     "certifications": "https://www.linkedin.com/in/quddus-larik/details/certifications/"

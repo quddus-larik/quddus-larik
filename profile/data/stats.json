@@ -15,7 +15,7 @@
     },
     {
       "year": 2026,
-      "count": 2029
+      "count": 2032
     }
   ],
   "oss": {
@@ -154,22 +154,22 @@
     "name": "quddus-larik",
     "url": "https://github.com/quddus-larik/quddus-larik",
     "description": "About tech stack and bio",
-    "pushedAt": "2026-12-17"
+    "pushedAt": "2026-12-21"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 40,
   "following": 30,
   "allTime": {
-    "contributions": 2335,
-    "commits": 2238,
+    "contributions": 2338,
+    "commits": 2241,
     "prs": 53,
     "issues": 7,
     "reviews": 5,
     "restricted": 936
   },
   "recent": {
-    "contributions": 2095,
-    "commits": 2010,
+    "contributions": 2098,
+    "commits": 2013,
     "prs": 52,
     "issues": 5,
     "reviews": 5,
@@ -2002,7 +2002,7 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 27,
+        "contributionCount": 30,
         "weekday": 1
       }
     ],
@@ -2191,8 +2191,15 @@
         ]
       },
       {
-        "weight": 37,
-        "edges": []
+        "weight": 40,
+        "edges": [
+          {
+            "size": 107668,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 29,
@@ -2916,7 +2923,14 @@
       },
       {
         "weight": 1,
-        "edges": []
+        "edges": [
+          {
+            "size": 107668,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
@@ -2977,9 +2991,9 @@
       "name": "quddus-larik",
       "url": "https://github.com/quddus-larik/quddus-larik",
       "description": "About tech stack and bio",
-      "language": null,
+      "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-21"
     },
     {
       "name": "sites",

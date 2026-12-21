@@ -37,7 +37,7 @@ export const LOUD = {
   languages: { bg: PAL.violet, fg: PAL.paper, sub: "#F1ECFF", accent: PAL.lime },
   wakatime: { bg: PAL.orange, fg: PAL.ink, sub: "#3A1408", accent: PAL.paper },
   history: { bg: PAL.pink, fg: PAL.ink, sub: "#3D0F21", accent: PAL.blue },
-  oss: { bg: PAL.teal, fg: PAL.ink, sub: "#3A0A05", accent: PAL.blue },
+  oss: { bg: PAL.violet, fg: PAL.paper, sub: "#F1ECFF", accent: PAL.lime },
   footer: { bg: PAL.ink, fg: PAL.paper, sub: "#C9C6BF", accent: PAL.lime },
 };
 
