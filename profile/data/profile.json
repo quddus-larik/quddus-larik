@@ -34,7 +34,28 @@
       "year": "2026-2030"
     }
   ],
-  "certifications": [],
+  "certifications": [
+    {
+      "name": "TypeScript Development",
+      "issuer": "Mimo",
+      "year": "2025"
+    },
+    {
+      "name": "Full Stack Engineering with JavaScript",
+      "issuer": "CodeSignal",
+      "year": "2025"
+    },
+    {
+      "name": "MySQL 5.0 Development",
+      "issuer": "CodeSignal",
+      "year": "2025"
+    },
+    {
+      "name": "Web 3.0 Development",
+      "issuer": "Algorand Technologies",
+      "year": "2025"
+    }
+  ],
   "projects": [
     {
       "name": "GoApps",
