@@ -1,9 +1,12 @@
+import { existsSync, readFileSync } from "node:fs";
 import { text, label, anim, sq, pill, shapes, deco, id, now } from "../render/svg.mjs";
 import { width, fit, truncate } from "../render/fonts.mjs";
 import { LOUD, PAL, R } from "../render/theme.mjs";
 import { W } from "./kit.mjs";
 
 const C = LOUD.hero;
+const AVATAR_PATH = new URL("../../assets/avatar.png", import.meta.url);
+const AVATAR = existsSync(AVATAR_PATH) ? `data:image/png;base64,${readFileSync(AVATAR_PATH).toString("base64")}` : null;
 
 export function tiles({ profile }) {
   return [{ key: "hero", slot: "full", href: profile.website, alt: `${profile.name}, ${profile.headline}`, draw: () => draw(profile) }];
@@ -70,9 +73,13 @@ function draw(profile) {
 
   // shapes: right half, partly off-edge, clipped by the card squircle
   const d0 = now();
+  const avX = w - 150, avY = 205, avR = 118, avId = id("av");
+  const avatarShape = AVATAR
+    ? `<circle cx="${avX}" cy="${avY}" r="${avR}" fill="${PAL.lime}"/><clipPath id="${avId}"><circle cx="${avX}" cy="${avY}" r="${avR - 4}"/></clipPath><image href="${AVATAR}" x="${avX - avR + 4}" y="${avY - avR + 4}" width="${(avR - 4) * 2}" height="${(avR - 4) * 2}" clip-path="url(#${avId})" preserveAspectRatio="xMidYMid slice"/>`
+    : shapes.circle(avX, avY, avR, PAL.lime);
   const decor =
     deco(shapes.blob(w - 140, 120, 150, PAL.blue, 0.55), "fade", 0) +
-    deco(shapes.circle(w - 150, 205, 118, PAL.lime), "pop", d0 * 0 + 0.1, true) +
+    deco(avatarShape, "pop", d0 * 0 + 0.1, true) +
     deco(shapes.block(w - 300, 300, 112, -14, PAL.blue, R.tile + 8), "spin", 0.25) +
     deco(shapes.wedge(w, h, 170, PAL.pink, 180, 270), "drift", 0.35) +
     deco(shapes.sparkle(w - 70, 300, 30, PAL.paper), "spin", 0.55, true) +

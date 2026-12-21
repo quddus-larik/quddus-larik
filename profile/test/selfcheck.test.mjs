@@ -63,7 +63,7 @@ test("generated SVGs are safe, sized and titled", async () => {
     assert.ok(Buffer.byteLength(svg) <= SIZE_BUDGET, `${f} over size budget`);
     assert.match(svg, /^<svg [^>]*xmlns="http:\/\/www\.w3\.org\/2000\/svg"/, `${f} missing svg root`);
     assert.match(svg, /<title>[^<]+<\/title>/, `${f} missing <title>`);
-    assert.doesNotMatch(svg, /<script|<foreignObject|<image/i, `${f} has forbidden element`);
+    assert.doesNotMatch(svg, /<script|<foreignObject|<image(?![^>]+href="data:image\/(?:png|jpeg|webp);base64,)/i, `${f} has forbidden element`);
     // no external http(s) refs except the xmlns namespace
     const external = svg.replace(/xmlns="http:\/\/www\.w3\.org\/2000\/svg"/g, "").match(/https?:\/\//);
     assert.equal(external, null, `${f} references external URL`);
