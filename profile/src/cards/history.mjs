@@ -1,18 +1,17 @@
 import { text, label, anim, rollNumber, drawAttrs, shapes, deco, fmt, id } from "../render/svg.mjs";
 import { LOUD, PAL, R } from "../render/theme.mjs";
 import { W } from "./kit.mjs";
-import { ROW_H } from "./wakatime.mjs";
 
 const C = LOUD.history;
 
 export function tiles({ stats, profile }) {
   const yr = (stats.yearly || []).filter((y) => y.count >= 0);
   if (yr.length < 2) return [];
-  return [{ key: "history", slot: "half", group: "time", href: `https://github.com/${profile.handle}`, alt: `Contributions per year since ${yr[0].year}`, draw: () => draw(yr) }];
+  return [{ key: "history", slot: "full", group: "time", href: `https://github.com/${profile.handle}`, alt: `Contributions per year since ${yr[0].year}`, draw: () => draw(yr) }];
 }
 
 function draw(yr) {
-  const w = W.half, h = ROW_H, P = R.pad + 8;
+  const w = W.full, h = 280, P = R.pad + 12;
   const best = yr.reduce((a, b) => (b.count > a.count ? b : a));
   const first = yr.find((y) => y.count >= 50); // tiny first years make silly multipliers
   const growth = first && first !== best ? Math.round(best.count / first.count) : null;
@@ -21,8 +20,8 @@ function draw(yr) {
   b += anim(text(P, P + 30 + 96 + 32, `was the big one: ${fmt(best.count)}`, { f: "display", size: 26, fill: C.fg }), "rise");
   if (growth && growth > 1) b += anim(text(P, P + 30 + 96 + 56, `${growth}x more than ${first.year}`, { f: "mono", size: 12, fill: C.sub }), "rise");
 
-  // area chart: line draws, area fades in after, points pop
-  const top = P + 30 + 96 + 96, cx0 = P, cw = w - P * 2, ch = h - top - R.pad - 34;
+  // area chart on the right half: line draws, area fades in after, points pop
+  const cx0 = 380, top = P + 48, cw = w - cx0 - P, ch = h - top - R.pad - 34;
   const max = Math.max(...yr.map((y) => y.count), 1);
   const pts = yr.map((y, i) => [cx0 + (i / (yr.length - 1)) * cw, top + ch - (y.count / max) * ch]);
   // smooth with a monotone-ish cardinal curve
@@ -45,7 +44,7 @@ function draw(yr) {
   const decor =
     deco(shapes.blob(w - 40, 60, 120, PAL.orange, 0.7), "fade", 0) +
     deco(shapes.sparkle(w - 52, 58, 28, PAL.blue), "spin", 0.3, true) +
-    deco(shapes.sparkle(w - 92, 236, 12, PAL.ink), "spin", 0.45) +
+    deco(shapes.sparkle(cx0 - 44, h - 52, 12, PAL.ink), "spin", 0.45) +
     deco(shapes.dots(w - 150, 30, 4, 3, 14, PAL.ink, 2, 0.25), "fade", 0.3) +
     shapes.grain(w, h, 0.07);
   return { w, h, body: b, decor, bg: C.bg, title: `Contributions per year since ${yr[0].year}, best year ${best.year} with ${fmt(best.count)}` };
