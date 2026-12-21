@@ -58,7 +58,7 @@
   ],
   "projects": [
     {
-      "name": "GoApps",
+      "name": "WinCipher",
       "description": "A minimal Windows app that converts files into other formats privately, and entirely offline",
       "stack": [
         "TypeScript",
