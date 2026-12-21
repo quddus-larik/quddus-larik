@@ -1,0 +1,210 @@
+{
+  "name": "Quddus Larik",
+  "handle": "quddus-larik",
+  "headline": "Forward Deployed Engineer",
+  "tagline": "Building production full-stack systems, integrations, and developer tools.",
+  "location": "Islamabad, Pakistan",
+  "summary": "Forward Deployed Engineer building production web applications, backend APIs, and practical desktop and developer tools with TypeScript, React, Next.js, and Python.",
+  "availability": "Open to collaboration",
+  "current": {
+    "role": "Forward Deployed Engineer",
+    "company": "quddus.is-a.dev",
+    "since": "2024-01"
+  },
+  "experience": [
+    {
+      "role": "Freelancer",
+      "company": "Freelancer",
+      "start": "2024-01",
+      "end": null,
+      "highlights": []
+    },
+    {
+      "role": "Self Employed",
+      "company": "Self Employed",
+      "start": "2024-01",
+      "end": null,
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Science, 1st Semester",
+      "school": "Fuusat Islamabad",
+      "year": "2026-2030"
+    }
+  ],
+  "certifications": [],
+  "projects": [
+    {
+      "name": "GoApps",
+      "description": "A minimal Windows app that converts files into other formats privately, and entirely offline",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "Tauri",
+        "Rust"
+      ],
+      "repo": "quddus-larik/WinCipher",
+      "url": "https://wincipher.vercel.app"
+    },
+    {
+      "name": "TinyGround",
+      "description": "A browser-based code playground supporting 40+ programming languages",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "Next.js",
+        "Tailwind CSS",
+        "Shadcn UI"
+      ],
+      "repo": "quddus-larik/tiny-ground",
+      "url": "https://tinyground.vercel.app"
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Go",
+      "PHP",
+      "Kotlin",
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworks": [
+      "Laravel",
+      "Laravel Livewire",
+      "React",
+      "Next.js",
+      "Node.js",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Jetpack Compose",
+      "gRPC",
+      "Protocol Buffers"
+    ],
+    "infra": [
+      "Kubernetes",
+      "Docker",
+      "GCP",
+      "GitHub Actions",
+      "ArgoCD",
+      "Grafana",
+      "Prometheus",
+      "Loki",
+      "Promtail",
+      "Nginx",
+      "Linux",
+      "Ubuntu",
+      "RabbitMQ"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "MySQL",
+      "Oracle Database",
+      "Redis",
+      "Supabase"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Figma",
+      "VS Code",
+      "IntelliJ IDEA",
+      "PhpStorm",
+      "WebStorm",
+      "PyCharm",
+      "Android Studio",
+      "Postman",
+      "npm"
+    ]
+  },
+  "skillicons": {
+    "dev": "go,php,laravel,nextjs,react,ts,js,kotlin,py,tailwind,nodejs,html,css",
+    "infra": "docker,kubernetes,githubactions,grafana,prometheus,nginx,linux,ubuntu,rabbitmq,postgres,mysql,redis,gcp,supabase",
+    "tools": "figma,git,github,vscode,idea,phpstorm,webstorm,pycharm,androidstudio,postman,npm"
+  },
+  "socials": [
+    {
+      "label": "Website",
+      "url": "https://quddus.is-a.dev",
+      "icon": "website",
+      "handle": "quddus.is-a.dev"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ilramdhan",
+      "icon": "linkedin",
+      "handle": "in/ilramdhan"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/quddus-larik",
+      "icon": "github",
+      "handle": "@quddus-larik"
+    },
+    {
+      "label": "X",
+      "url": "https://twitter.com/ilramadhan_",
+      "icon": "x",
+      "handle": "@ilramadhan_"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ilramadhan_",
+      "icon": "instagram",
+      "handle": "@ilramadhan_"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discordapp.com/users/568987901724065805",
+      "icon": "discord",
+      "handle": "Say hi"
+    },
+    {
+      "label": "Steam",
+      "url": "https://steamcommunity.com/profiles/76561199015659084",
+      "icon": "steam",
+      "handle": "Play together"
+    }
+  ],
+  "email": "qudduslarek@proton.me",
+  "website": "https://quddus.is-a.dev",
+  "blog": null,
+  "blog_posts": [],
+  "more_projects": [],
+  "honors": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": [
+      "ilramdhan",
+      "GithubStats",
+      "Snake-in-Contribution-Grid",
+      "skills-introduction-to-github",
+      "skills-secure-repository-supply-chain",
+      "tes"
+    ],
+    "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
+  },
+  "now": "Building customer-ready full-stack products, APIs, and open-source tools.",
+  "wakatime": {
+    "user": null,
+    "url": null
+  },
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/quddus-larik/details/experience/",
+    "certifications": "https://www.linkedin.com/in/quddus-larik/details/certifications/"
+  },
+  "cv": null,
+  "oss": {
+    "exclude": [
+      "CH2-PS254/easeyoga-app"
+    ],
+    "note": "Public repos never shown on the open-source card (e.g. group capstones)."
+  }
+}
