@@ -26,7 +26,7 @@ export const PAL = {
   orange: "#FF6B3D",
   violet: "#6D3BFF",
   lavender: "#C9B8FF",
-  teal: "#2DD4BF",
+  teal: "#FF2B14",
 };
 
 // Per-card signature colours. fg = main text, sub = secondary text (≥4.5:1 on bg), accent = shapes/highlights.
@@ -37,7 +37,7 @@ export const LOUD = {
   languages: { bg: PAL.violet, fg: PAL.paper, sub: "#F1ECFF", accent: PAL.lime },
   wakatime: { bg: PAL.orange, fg: PAL.ink, sub: "#3A1408", accent: PAL.paper },
   history: { bg: PAL.pink, fg: PAL.ink, sub: "#3D0F21", accent: PAL.blue },
-  oss: { bg: PAL.teal, fg: PAL.ink, sub: "#0B3A33", accent: PAL.blue },
+  oss: { bg: PAL.teal, fg: PAL.ink, sub: "#3A0A05", accent: PAL.blue },
   footer: { bg: PAL.ink, fg: PAL.paper, sub: "#C9C6BF", accent: PAL.lime },
 };
 
@@ -72,7 +72,7 @@ export const GROUP = {
   education: { shape: PAL.lavender, light: PAL.violet, dark: PAL.lavender },
   stack: { shape: PAL.orange, light: "#C2410C", dark: PAL.orange },
   projects: { shape: PAL.lime, light: PAL.blue, dark: PAL.lime },
-  shipped: { shape: PAL.teal, light: "#0F766E", dark: PAL.teal },
+  shipped: { shape: PAL.teal, light: "#C81E0B", dark: PAL.teal },
   writing: { shape: PAL.pink, light: "#BE185D", dark: PAL.pink },
   connect: { shape: PAL.blue, light: PAL.blue, dark: PAL.lime },
   now: { shape: PAL.lime, light: PAL.blue, dark: PAL.lime },
