@@ -119,7 +119,7 @@ export function tiles(ctx) {
   out.push(header("projects", "Featured projects", `${projects.length} picks · click a card to open it`, "projects"));
   projects.forEach((p, i) => {
     const live = p.repo ? stats.projects?.[p.repo] : null;
-    out.push({ key: `project-${slug(p.name)}`, slot: "third", group: "projects", href: p.url || `https://github.com/${p.repo}`, alt: `${p.name}: ${p.description}`, draw: (t) => projectTile(p, i, live, t) });
+    out.push({ key: `project-${slug(p.name)}`, slot: "third", group: "projects", href: p.url || (p.repo ? `https://github.com/${p.repo}` : profile.website || `https://github.com/${profile.handle}`), alt: `${p.name}: ${p.description}`, draw: (t) => projectTile(p, i, live, t) });
   });
 
   const repos = (stats.recentRepos || []).slice(0, 6);

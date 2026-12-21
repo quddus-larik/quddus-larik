@@ -15,7 +15,7 @@
     },
     {
       "year": 2026,
-      "count": 2032
+      "count": 2039
     }
   ],
   "oss": {
@@ -160,16 +160,16 @@
   "followers": 40,
   "following": 30,
   "allTime": {
-    "contributions": 2338,
-    "commits": 2241,
+    "contributions": 2345,
+    "commits": 2248,
     "prs": 53,
     "issues": 7,
     "reviews": 5,
     "restricted": 936
   },
   "recent": {
-    "contributions": 2098,
-    "commits": 2013,
+    "contributions": 2105,
+    "commits": 2020,
     "prs": 52,
     "issues": 5,
     "reviews": 5,
@@ -2002,7 +2002,7 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 30,
+        "contributionCount": 37,
         "weekday": 1
       }
     ],
@@ -2180,23 +2180,23 @@
         ]
       },
       {
+        "weight": 47,
+        "edges": [
+          {
+            "size": 107668,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
         "weight": 45,
         "edges": [
           {
             "size": 2060,
             "node": {
               "name": "TypeScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 40,
-        "edges": [
-          {
-            "size": 107668,
-            "node": {
-              "name": "JavaScript"
             }
           }
         ]

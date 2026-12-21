@@ -83,6 +83,16 @@
       ],
       "repo": "quddus-larik/tiny-ground",
       "url": "https://tinyground.vercel.app"
+    },
+    {
+      "name": "openUrdu",
+      "description": "The Advanced RTL Document Editor (Currently in Research Phase)",
+      "stack": [
+        "Rust",
+        "Rune"
+      ],
+      "repo": null,
+      "url": null
     }
   ],
   "skills": {
