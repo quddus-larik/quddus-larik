@@ -11,19 +11,83 @@
     },
     {
       "year": 2025,
-      "count": 271
+      "count": 269
     },
     {
       "year": 2026,
-      "count": 2041
+      "count": 2052
     }
   ],
   "oss": {
-    "opened": 0,
-    "merged": 0,
-    "repoCount": 0,
-    "top": [],
-    "orgs": []
+    "opened": 22,
+    "merged": 20,
+    "repoCount": 8,
+    "top": [
+      {
+        "name": "llabsic/Quizily",
+        "url": "https://github.com/llabsic/Quizily",
+        "owner": "llabsic",
+        "prs": 11,
+        "merged": 10
+      },
+      {
+        "name": "Biazhem/Hospital-Management-System-JavaSwing",
+        "url": "https://github.com/Biazhem/Hospital-Management-System-JavaSwing",
+        "owner": "Biazhem",
+        "prs": 2,
+        "merged": 2
+      },
+      {
+        "name": "devs-abubakar/fullstack-todo",
+        "url": "https://github.com/devs-abubakar/fullstack-todo",
+        "owner": "devs-abubakar",
+        "prs": 2,
+        "merged": 2
+      },
+      {
+        "name": "emmabostian/developer-portfolios",
+        "url": "https://github.com/emmabostian/developer-portfolios",
+        "owner": "emmabostian",
+        "prs": 2,
+        "merged": 2
+      },
+      {
+        "name": "llabsic/demo-repo",
+        "url": "https://github.com/llabsic/demo-repo",
+        "owner": "llabsic",
+        "prs": 2,
+        "merged": 1
+      },
+      {
+        "name": "DavidHDev/react-bits",
+        "url": "https://github.com/DavidHDev/react-bits",
+        "owner": "DavidHDev",
+        "prs": 1,
+        "merged": 1
+      },
+      {
+        "name": "devs-abubakar/studyPdf.ai",
+        "url": "https://github.com/devs-abubakar/studyPdf.ai",
+        "owner": "devs-abubakar",
+        "prs": 1,
+        "merged": 1
+      },
+      {
+        "name": "is-a-dev/register",
+        "url": "https://github.com/is-a-dev/register",
+        "owner": "is-a-dev",
+        "prs": 1,
+        "merged": 1
+      }
+    ],
+    "orgs": [
+      "llabsic",
+      "Biazhem",
+      "devs-abubakar",
+      "emmabostian",
+      "DavidHDev",
+      "is-a-dev"
+    ]
   },
   "wakatime": {
     "hours": 2123,
@@ -94,28 +158,23 @@
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 40,
-  "following": 30,
+  "following": 29,
   "allTime": {
-    "contributions": 2347,
-    "commits": 2250,
-    "prs": 53,
-    "issues": 7,
-    "reviews": 5,
-    "restricted": 936
+    "contributions": 2356,
+    "commits": 2163,
+    "prs": 98,
+    "issues": 41,
+    "reviews": 9,
+    "restricted": 0
   },
   "recent": {
-    "contributions": 2107,
-    "commits": 2022,
-    "prs": 52,
-    "issues": 5,
-    "reviews": 5,
-    "restricted": 856,
+    "contributions": 2115,
+    "commits": 1942,
+    "prs": 97,
+    "issues": 39,
+    "reviews": 9,
+    "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-21",
-        "contributionCount": 3,
-        "weekday": 0
-      },
       {
         "date": "2025-12-22",
         "contributionCount": 3,
@@ -253,7 +312,7 @@
       },
       {
         "date": "2026-01-18",
-        "contributionCount": 20,
+        "contributionCount": 19,
         "weekday": 0
       },
       {
@@ -263,7 +322,7 @@
       },
       {
         "date": "2026-01-20",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 2
       },
       {
@@ -283,12 +342,12 @@
       },
       {
         "date": "2026-01-24",
-        "contributionCount": 18,
+        "contributionCount": 17,
         "weekday": 6
       },
       {
         "date": "2026-01-25",
-        "contributionCount": 10,
+        "contributionCount": 11,
         "weekday": 0
       },
       {
@@ -298,12 +357,12 @@
       },
       {
         "date": "2026-01-27",
-        "contributionCount": 17,
+        "contributionCount": 16,
         "weekday": 2
       },
       {
         "date": "2026-01-28",
-        "contributionCount": 11,
+        "contributionCount": 12,
         "weekday": 3
       },
       {
@@ -1888,7 +1947,7 @@
       },
       {
         "date": "2026-12-11",
-        "contributionCount": 10,
+        "contributionCount": 9,
         "weekday": 5
       },
       {
@@ -1913,12 +1972,12 @@
       },
       {
         "date": "2026-12-16",
-        "contributionCount": 17,
+        "contributionCount": 16,
         "weekday": 3
       },
       {
         "date": "2026-12-17",
-        "contributionCount": 49,
+        "contributionCount": 50,
         "weekday": 4
       },
       {
@@ -1938,11 +1997,51 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 39,
+        "contributionCount": 43,
         "weekday": 1
+      },
+      {
+        "date": "2026-12-22",
+        "contributionCount": 8,
+        "weekday": 2
       }
     ],
     "languageWeights": [
+      {
+        "weight": 325,
+        "edges": [
+          {
+            "size": 549463,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 15025,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 6807,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 1657,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 327,
+            "node": {
+              "name": "Go"
+            }
+          }
+        ]
+      },
       {
         "weight": 303,
         "edges": [
@@ -1968,6 +2067,76 @@
             "size": 559,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 211,
+        "edges": [
+          {
+            "size": 193416,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 6914,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2654,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 54,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 168,
+        "edges": [
+          {
+            "size": 1790888,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 596295,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 22776,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 21097,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 12503,
+            "node": {
+              "name": "Batchfile"
+            }
+          },
+          {
+            "size": 11320,
+            "node": {
+              "name": "Shell"
             }
           }
         ]
@@ -2119,7 +2288,7 @@
         "weight": 49,
         "edges": [
           {
-            "size": 107668,
+            "size": 108498,
             "node": {
               "name": "JavaScript"
             }
@@ -2133,6 +2302,23 @@
             "size": 2060,
             "node": {
               "name": "TypeScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 45,
+        "edges": [
+          {
+            "size": 6723,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 899,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -2167,6 +2353,29 @@
             "size": 245,
             "node": {
               "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 19,
+        "edges": [
+          {
+            "size": 131110,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 6837,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2757,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2241,7 +2450,7 @@
         ]
       },
       {
-        "weight": 10,
+        "weight": 7,
         "edges": [
           {
             "size": 318864,
@@ -2264,12 +2473,46 @@
         ]
       },
       {
+        "weight": 6,
+        "edges": [
+          {
+            "size": 9518,
+            "node": {
+              "name": "Rust"
+            }
+          }
+        ]
+      },
+      {
         "weight": 5,
         "edges": [
           {
             "size": 8087,
             "node": {
               "name": "Go"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 18012,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 488,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 465,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -2299,6 +2542,17 @@
             "size": 355,
             "node": {
               "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 79004,
+            "node": {
+              "name": "Python"
             }
           }
         ]
@@ -2342,31 +2596,9 @@
         "weight": 3,
         "edges": [
           {
-            "size": 79004,
-            "node": {
-              "name": "Python"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
             "size": 45189,
             "node": {
               "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 2,
-        "edges": [
-          {
-            "size": 1243,
-            "node": {
-              "name": "Rust"
             }
           }
         ]
@@ -2383,8 +2615,15 @@
         ]
       },
       {
-        "weight": 1,
-        "edges": []
+        "weight": 2,
+        "edges": [
+          {
+            "size": 1243,
+            "node": {
+              "name": "Rust"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
@@ -2408,14 +2647,25 @@
             }
           }
         ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2816,
+            "node": {
+              "name": "TypeScript"
+            }
+          }
+        ]
       }
     ]
   },
   "repos": {
-    "total": 26,
-    "public": 26,
-    "private": 0,
-    "stars": 13,
+    "total": 35,
+    "public": 25,
+    "private": 10,
+    "stars": 12,
     "forks": 1,
     "publicLanguages": [
       {
@@ -2470,29 +2720,6 @@
           },
           {
             "size": 3432,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 559,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 50888,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 3419,
             "node": {
               "name": "CSS"
             }
@@ -2647,6 +2874,29 @@
           },
           {
             "size": 443,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 50888,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 3419,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 559,
             "node": {
               "name": "JavaScript"
             }
@@ -2763,10 +3013,6 @@
       },
       {
         "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
         "edges": [
           {
             "size": 113425,
@@ -2861,7 +3107,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 107668,
+            "size": 108498,
             "node": {
               "name": "JavaScript"
             }
@@ -2934,18 +3180,10 @@
     {
       "name": "sites",
       "url": "https://github.com/quddus-larik/sites",
-      "description": "I developed a project about Weather app",
+      "description": "simple sites",
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-14"
-    },
-    {
-      "name": "empty-code",
-      "url": "https://github.com/quddus-larik/empty-code",
-      "description": "Simple TODO web application written in single HTML, CSS,JS code with CRUD operation using arrays and objects ",
-      "language": null,
-      "stars": 0,
-      "pushedAt": "2026-12-11"
     },
     {
       "name": "simple-backend",
@@ -2970,6 +3208,14 @@
       "language": "Rust",
       "stars": 0,
       "pushedAt": "2026-12-03"
+    },
+    {
+      "name": "smaa",
+      "url": "https://github.com/quddus-larik/smaa",
+      "description": "Frontend for E-commerce applications. (Under development)",
+      "language": "CSS",
+      "stars": 0,
+      "pushedAt": "2026-10-16"
     }
   ],
   "projects": {
