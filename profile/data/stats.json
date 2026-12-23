@@ -154,32 +154,27 @@
     "name": "quddus-larik",
     "url": "https://github.com/quddus-larik/quddus-larik",
     "description": "About tech stack and bio",
-    "pushedAt": "2026-12-21"
+    "pushedAt": "2026-12-22"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 40,
   "following": 29,
   "allTime": {
     "contributions": 2356,
-    "commits": 2163,
+    "commits": 2160,
     "prs": 98,
     "issues": 41,
     "reviews": 9,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2115,
-    "commits": 1942,
+    "contributions": 2112,
+    "commits": 1939,
     "prs": 97,
     "issues": 39,
     "reviews": 9,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-22",
-        "contributionCount": 3,
-        "weekday": 1
-      },
       {
         "date": "2025-12-23",
         "contributionCount": 0,
@@ -2004,6 +1999,11 @@
         "date": "2026-12-22",
         "contributionCount": 8,
         "weekday": 2
+      },
+      {
+        "date": "2026-12-23",
+        "contributionCount": 0,
+        "weekday": 3
       }
     ],
     "languageWeights": [
@@ -2450,29 +2450,6 @@
         ]
       },
       {
-        "weight": 7,
-        "edges": [
-          {
-            "size": 318864,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 4605,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 81,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
         "weight": 6,
         "edges": [
           {
@@ -2542,6 +2519,29 @@
             "size": 355,
             "node": {
               "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 318864,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4605,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 81,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -3175,7 +3175,7 @@
       "description": "About tech stack and bio",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "sites",
