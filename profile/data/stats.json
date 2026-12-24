@@ -15,7 +15,7 @@
     },
     {
       "year": 2026,
-      "count": 2052
+      "count": 2021
     }
   ],
   "oss": {
@@ -151,26 +151,26 @@
     ]
   },
   "latestRepo": {
-    "name": "quddus-larik",
-    "url": "https://github.com/quddus-larik/quddus-larik",
-    "description": "About tech stack and bio",
-    "pushedAt": "2026-12-23"
+    "name": "DirFlow",
+    "url": "https://github.com/quddus-larik/DirFlow",
+    "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
+    "pushedAt": "2026-12-24"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 41,
   "following": 30,
   "allTime": {
-    "contributions": 2356,
-    "commits": 4099,
-    "prs": 195,
+    "contributions": 2325,
+    "commits": 4013,
+    "prs": 196,
     "issues": 80,
     "reviews": 18,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2112,
-    "commits": 1939,
-    "prs": 97,
+    "contributions": 2081,
+    "commits": 1908,
+    "prs": 98,
     "issues": 39,
     "reviews": 9,
     "restricted": 0,
@@ -572,37 +572,37 @@
       },
       {
         "date": "2026-03-13",
-        "contributionCount": 29,
+        "contributionCount": 17,
         "weekday": 5
       },
       {
         "date": "2026-03-14",
-        "contributionCount": 13,
+        "contributionCount": 4,
         "weekday": 6
       },
       {
         "date": "2026-03-15",
-        "contributionCount": 4,
+        "contributionCount": 2,
         "weekday": 0
       },
       {
         "date": "2026-03-16",
-        "contributionCount": 7,
+        "contributionCount": 6,
         "weekday": 1
       },
       {
         "date": "2026-03-17",
-        "contributionCount": 6,
+        "contributionCount": 5,
         "weekday": 2
       },
       {
         "date": "2026-03-18",
-        "contributionCount": 11,
+        "contributionCount": 8,
         "weekday": 3
       },
       {
         "date": "2026-03-19",
-        "contributionCount": 8,
+        "contributionCount": 5,
         "weekday": 4
       },
       {
@@ -612,12 +612,12 @@
       },
       {
         "date": "2026-03-21",
-        "contributionCount": 8,
+        "contributionCount": 2,
         "weekday": 6
       },
       {
         "date": "2026-03-22",
-        "contributionCount": 3,
+        "contributionCount": 2,
         "weekday": 0
       },
       {
@@ -627,17 +627,17 @@
       },
       {
         "date": "2026-03-24",
-        "contributionCount": 8,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-03-25",
-        "contributionCount": 7,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-03-26",
-        "contributionCount": 6,
+        "contributionCount": 1,
         "weekday": 4
       },
       {
@@ -652,7 +652,7 @@
       },
       {
         "date": "2026-03-29",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -667,17 +667,17 @@
       },
       {
         "date": "2026-04-01",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-04-02",
-        "contributionCount": 6,
+        "contributionCount": 1,
         "weekday": 4
       },
       {
         "date": "2026-04-03",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -717,7 +717,7 @@
       },
       {
         "date": "2026-04-11",
-        "contributionCount": 4,
+        "contributionCount": 6,
         "weekday": 6
       },
       {
@@ -747,7 +747,7 @@
       },
       {
         "date": "2026-04-17",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 5
       },
       {
@@ -777,7 +777,7 @@
       },
       {
         "date": "2026-04-23",
-        "contributionCount": 4,
+        "contributionCount": 8,
         "weekday": 4
       },
       {
@@ -787,12 +787,12 @@
       },
       {
         "date": "2026-04-25",
-        "contributionCount": 0,
+        "contributionCount": 6,
         "weekday": 6
       },
       {
         "date": "2026-04-26",
-        "contributionCount": 1,
+        "contributionCount": 2,
         "weekday": 0
       },
       {
@@ -1907,7 +1907,7 @@
       },
       {
         "date": "2026-12-05",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
@@ -2002,13 +2002,13 @@
       },
       {
         "date": "2026-12-24",
-        "contributionCount": 0,
+        "contributionCount": 25,
         "weekday": 4
       }
     ],
     "languageWeights": [
       {
-        "weight": 325,
+        "weight": 329,
         "edges": [
           {
             "size": 549463,
@@ -2017,7 +2017,7 @@
             }
           },
           {
-            "size": 15025,
+            "size": 22540,
             "node": {
               "name": "CSS"
             }
@@ -2252,10 +2252,6 @@
         ]
       },
       {
-        "weight": 69,
-        "edges": []
-      },
-      {
         "weight": 62,
         "edges": [
           {
@@ -2299,17 +2295,6 @@
         "weight": 45,
         "edges": [
           {
-            "size": 2060,
-            "node": {
-              "name": "TypeScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 45,
-        "edges": [
-          {
             "size": 6723,
             "node": {
               "name": "TypeScript"
@@ -2319,6 +2304,46 @@
             "size": 899,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 45,
+        "edges": [
+          {
+            "size": 2060,
+            "node": {
+              "name": "TypeScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 39,
+        "edges": [
+          {
+            "size": 23194,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 10058,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3116,
+            "node": {
+              "name": "Astro"
+            }
+          },
+          {
+            "size": 2914,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2358,29 +2383,6 @@
         ]
       },
       {
-        "weight": 19,
-        "edges": [
-          {
-            "size": 131110,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 6837,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 2757,
-            "node": {
-              "name": "CSS"
-            }
-          }
-        ]
-      },
-      {
         "weight": 14,
         "edges": [
           {
@@ -2405,6 +2407,35 @@
             "size": 277,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 14,
+        "edges": [
+          {
+            "size": 294478,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 53408,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 465,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 59,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2464,17 +2495,6 @@
         "weight": 5,
         "edges": [
           {
-            "size": 8087,
-            "node": {
-              "name": "Go"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 5,
-        "edges": [
-          {
             "size": 18012,
             "node": {
               "name": "TypeScript"
@@ -2488,6 +2508,40 @@
           },
           {
             "size": 465,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 8087,
+            "node": {
+              "name": "Go"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 318864,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4605,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 81,
             "node": {
               "name": "JavaScript"
             }
@@ -2524,40 +2578,6 @@
         ]
       },
       {
-        "weight": 4,
-        "edges": [
-          {
-            "size": 318864,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 4605,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 81,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 79004,
-            "node": {
-              "name": "Python"
-            }
-          }
-        ]
-      },
-      {
         "weight": 3,
         "edges": [
           {
@@ -2588,6 +2608,17 @@
             "size": 256,
             "node": {
               "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 79004,
+            "node": {
+              "name": "Python"
             }
           }
         ]
@@ -2662,9 +2693,9 @@
     ]
   },
   "repos": {
-    "total": 35,
+    "total": 34,
     "public": 25,
-    "private": 10,
+    "private": 9,
     "stars": 12,
     "forks": 1,
     "publicLanguages": [
@@ -2728,6 +2759,35 @@
             "size": 559,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 294478,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 53408,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 465,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 59,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2934,10 +2994,6 @@
       },
       {
         "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
         "edges": [
           {
             "size": 90865,
@@ -2953,6 +3009,35 @@
           },
           {
             "size": 1996,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 23194,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 10058,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3116,
+            "node": {
+              "name": "Astro"
+            }
+          },
+          {
+            "size": 2914,
             "node": {
               "name": "CSS"
             }
@@ -3170,12 +3255,20 @@
   },
   "recentRepos": [
     {
+      "name": "DirFlow",
+      "url": "https://github.com/quddus-larik/DirFlow",
+      "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-24"
+    },
+    {
       "name": "quddus-larik",
       "url": "https://github.com/quddus-larik/quddus-larik",
       "description": "About tech stack and bio",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-23"
+      "pushedAt": "2026-12-24"
     },
     {
       "name": "sites",
@@ -3192,14 +3285,6 @@
       "language": "JavaScript",
       "stars": 0,
       "pushedAt": "2026-12-11"
-    },
-    {
-      "name": "baar",
-      "url": "https://github.com/quddus-larik/baar",
-      "description": null,
-      "language": null,
-      "stars": 0,
-      "pushedAt": "2026-12-05"
     },
     {
       "name": "rust-tutor",
