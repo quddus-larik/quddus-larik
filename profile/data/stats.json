@@ -15,7 +15,7 @@
     },
     {
       "year": 2026,
-      "count": 2021
+      "count": 2022
     }
   ],
   "oss": {
@@ -160,26 +160,21 @@
   "followers": 41,
   "following": 30,
   "allTime": {
-    "contributions": 2325,
-    "commits": 4013,
+    "contributions": 2326,
+    "commits": 4014,
     "prs": 196,
     "issues": 80,
     "reviews": 18,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2081,
-    "commits": 1908,
+    "contributions": 2082,
+    "commits": 1909,
     "prs": 98,
     "issues": 39,
     "reviews": 9,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-24",
-        "contributionCount": 0,
-        "weekday": 3
-      },
       {
         "date": "2025-12-25",
         "contributionCount": 10,
@@ -2002,8 +1997,13 @@
       },
       {
         "date": "2026-12-24",
-        "contributionCount": 25,
+        "contributionCount": 26,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
     "languageWeights": [
@@ -2320,7 +2320,7 @@
         ]
       },
       {
-        "weight": 39,
+        "weight": 40,
         "edges": [
           {
             "size": 23194,
@@ -2329,7 +2329,7 @@
             }
           },
           {
-            "size": 10058,
+            "size": 23099,
             "node": {
               "name": "JavaScript"
             }
@@ -2696,7 +2696,7 @@
     "total": 34,
     "public": 25,
     "private": 9,
-    "stars": 12,
+    "stars": 13,
     "forks": 1,
     "publicLanguages": [
       {
@@ -2811,6 +2811,35 @@
             "size": 81,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 23194,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 23099,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3116,
+            "node": {
+              "name": "Astro"
+            }
+          },
+          {
+            "size": 2914,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -3009,35 +3038,6 @@
           },
           {
             "size": 1996,
-            "node": {
-              "name": "CSS"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 23194,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 10058,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 3116,
-            "node": {
-              "name": "Astro"
-            }
-          },
-          {
-            "size": 2914,
             "node": {
               "name": "CSS"
             }
@@ -3259,7 +3259,7 @@
       "url": "https://github.com/quddus-larik/DirFlow",
       "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "pushedAt": "2026-12-24"
     },
     {
