@@ -15,7 +15,7 @@
     },
     {
       "year": 2026,
-      "count": 2022
+      "count": 2025
     }
   ],
   "oss": {
@@ -151,35 +151,30 @@
     ]
   },
   "latestRepo": {
-    "name": "DirFlow",
-    "url": "https://github.com/quddus-larik/DirFlow",
-    "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
-    "pushedAt": "2026-12-24"
+    "name": "quddus-larik",
+    "url": "https://github.com/quddus-larik/quddus-larik",
+    "description": "About tech stack and bio",
+    "pushedAt": "2026-12-25"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 41,
   "following": 30,
   "allTime": {
-    "contributions": 2326,
-    "commits": 4014,
+    "contributions": 2329,
+    "commits": 4006,
     "prs": 196,
     "issues": 80,
-    "reviews": 18,
+    "reviews": 19,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2082,
-    "commits": 1909,
+    "contributions": 2075,
+    "commits": 1901,
     "prs": 98,
     "issues": 39,
-    "reviews": 9,
+    "reviews": 10,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-25",
-        "contributionCount": 10,
-        "weekday": 4
-      },
       {
         "date": "2025-12-26",
         "contributionCount": 4,
@@ -2002,8 +1997,13 @@
       },
       {
         "date": "2026-12-25",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 5
+      },
+      {
+        "date": "2026-12-26",
+        "contributionCount": 2,
+        "weekday": 6
       }
     ],
     "languageWeights": [
@@ -2072,7 +2072,7 @@
         ]
       },
       {
-        "weight": 211,
+        "weight": 201,
         "edges": [
           {
             "size": 193416,
@@ -2101,10 +2101,10 @@
         ]
       },
       {
-        "weight": 168,
+        "weight": 170,
         "edges": [
           {
-            "size": 1790888,
+            "size": 1841156,
             "node": {
               "name": "TypeScript"
             }
@@ -2295,6 +2295,17 @@
         "weight": 45,
         "edges": [
           {
+            "size": 2060,
+            "node": {
+              "name": "TypeScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 45,
+        "edges": [
+          {
             "size": 6723,
             "node": {
               "name": "TypeScript"
@@ -2304,17 +2315,6 @@
             "size": 899,
             "node": {
               "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 45,
-        "edges": [
-          {
-            "size": 2060,
-            "node": {
-              "name": "TypeScript"
             }
           }
         ]
@@ -2495,6 +2495,17 @@
         "weight": 5,
         "edges": [
           {
+            "size": 8087,
+            "node": {
+              "name": "Go"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
             "size": 18012,
             "node": {
               "name": "TypeScript"
@@ -2508,40 +2519,6 @@
           },
           {
             "size": 465,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 5,
-        "edges": [
-          {
-            "size": 8087,
-            "node": {
-              "name": "Go"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 4,
-        "edges": [
-          {
-            "size": 318864,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 4605,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 81,
             "node": {
               "name": "JavaScript"
             }
@@ -2573,6 +2550,29 @@
             "size": 355,
             "node": {
               "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 318864,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4605,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 81,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -3255,19 +3255,19 @@
   },
   "recentRepos": [
     {
-      "name": "DirFlow",
-      "url": "https://github.com/quddus-larik/DirFlow",
-      "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
-      "language": "TypeScript",
-      "stars": 1,
-      "pushedAt": "2026-12-24"
-    },
-    {
       "name": "quddus-larik",
       "url": "https://github.com/quddus-larik/quddus-larik",
       "description": "About tech stack and bio",
       "language": "JavaScript",
       "stars": 0,
+      "pushedAt": "2026-12-25"
+    },
+    {
+      "name": "DirFlow",
+      "url": "https://github.com/quddus-larik/DirFlow",
+      "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
+      "language": "TypeScript",
+      "stars": 1,
       "pushedAt": "2026-12-24"
     },
     {
