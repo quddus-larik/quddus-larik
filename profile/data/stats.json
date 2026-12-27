@@ -15,7 +15,7 @@
     },
     {
       "year": 2026,
-      "count": 2040
+      "count": 2041
     }
   ],
   "oss": {
@@ -151,25 +151,25 @@
     ]
   },
   "latestRepo": {
-    "name": "WinCipher",
-    "url": "https://github.com/quddus-larik/WinCipher",
-    "description": "A minimal Windows app that converts files into other formats quickly, privately, and entirely offline.  Just install, drop your files in, and convert with WinCipher.",
+    "name": "quddus-larik",
+    "url": "https://github.com/quddus-larik/quddus-larik",
+    "description": "About tech stack and bio",
     "pushedAt": "2026-12-27"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 41,
   "following": 30,
   "allTime": {
-    "contributions": 2346,
-    "commits": 4017,
+    "contributions": 2347,
+    "commits": 4018,
     "prs": 197,
     "issues": 80,
     "reviews": 20,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2086,
-    "commits": 1910,
+    "contributions": 2087,
+    "commits": 1911,
     "prs": 99,
     "issues": 39,
     "reviews": 11,
@@ -1997,7 +1997,7 @@
       },
       {
         "date": "2026-12-27",
-        "contributionCount": 4,
+        "contributionCount": 5,
         "weekday": 0
       }
     ],
@@ -2276,7 +2276,7 @@
         ]
       },
       {
-        "weight": 49,
+        "weight": 50,
         "edges": [
           {
             "size": 108498,
@@ -3262,28 +3262,20 @@
   },
   "recentRepos": [
     {
+      "name": "quddus-larik",
+      "url": "https://github.com/quddus-larik/quddus-larik",
+      "description": "About tech stack and bio",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-27"
+    },
+    {
       "name": "sites",
       "url": "https://github.com/quddus-larik/sites",
       "description": "simple sites",
       "language": "Astro",
       "stars": 0,
       "pushedAt": "2026-12-27"
-    },
-    {
-      "name": "quddus-larik",
-      "url": "https://github.com/quddus-larik/quddus-larik",
-      "description": "About tech stack and bio",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-26"
-    },
-    {
-      "name": "DirFlow",
-      "url": "https://github.com/quddus-larik/DirFlow",
-      "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
-      "language": "TypeScript",
-      "stars": 1,
-      "pushedAt": "2026-12-24"
     },
     {
       "name": "simple-backend",
@@ -3308,6 +3300,14 @@
       "language": "CSS",
       "stars": 0,
       "pushedAt": "2026-10-16"
+    },
+    {
+      "name": "inim",
+      "url": "https://github.com/quddus-larik/inim",
+      "description": "A personal GitHub AI assistant that lets you search about your repositories in natural language and manage hundreds of them with AI-powered support. (previously oneRepo) UNDER DEVELOPMENT!",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-10-05"
     }
   ],
   "projects": {
@@ -3322,6 +3322,12 @@
       "forks": 0,
       "language": "TypeScript",
       "pushedAt": "2026-07-23T18:58:07Z"
+    },
+    "quddus-larik/DirFlow": {
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-24T13:58:30Z"
     }
   },
   "posts": []
