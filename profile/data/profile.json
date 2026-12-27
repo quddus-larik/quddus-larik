@@ -85,13 +85,13 @@
       "url": "https://tinyground.vercel.app"
     },
     {
-      "name": "openUrdu",
-      "description": "The Advanced RTL Document Editor (Currently in Research Phase)",
+      "name": "DirFlow",
+      "description": "Agents Skill for enterprise applications to manage and organize codebase structures for better development",
       "stack": [
-        "Rust",
-        "Rune"
+        "MD",
+        "Javascript"
       ],
-      "repo": null,
+      "repo": "quddus-larik/DirFlow",
       "url": null
     }
   ],
