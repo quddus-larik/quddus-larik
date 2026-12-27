@@ -15,7 +15,7 @@
     },
     {
       "year": 2026,
-      "count": 2025
+      "count": 2040
     }
   ],
   "oss": {
@@ -151,40 +151,30 @@
     ]
   },
   "latestRepo": {
-    "name": "quddus-larik",
-    "url": "https://github.com/quddus-larik/quddus-larik",
-    "description": "About tech stack and bio",
-    "pushedAt": "2026-12-25"
+    "name": "WinCipher",
+    "url": "https://github.com/quddus-larik/WinCipher",
+    "description": "A minimal Windows app that converts files into other formats quickly, privately, and entirely offline.  Just install, drop your files in, and convert with WinCipher.",
+    "pushedAt": "2026-12-27"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 41,
   "following": 30,
   "allTime": {
-    "contributions": 2329,
-    "commits": 4006,
-    "prs": 196,
+    "contributions": 2346,
+    "commits": 4017,
+    "prs": 197,
     "issues": 80,
-    "reviews": 19,
+    "reviews": 20,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2075,
-    "commits": 1901,
-    "prs": 98,
+    "contributions": 2086,
+    "commits": 1910,
+    "prs": 99,
     "issues": 39,
-    "reviews": 10,
+    "reviews": 11,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-26",
-        "contributionCount": 4,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-27",
-        "contributionCount": 2,
-        "weekday": 6
-      },
       {
         "date": "2025-12-28",
         "contributionCount": 0,
@@ -1942,7 +1932,7 @@
       },
       {
         "date": "2026-12-14",
-        "contributionCount": 33,
+        "contributionCount": 35,
         "weekday": 1
       },
       {
@@ -2002,8 +1992,13 @@
       },
       {
         "date": "2026-12-26",
-        "contributionCount": 2,
+        "contributionCount": 11,
         "weekday": 6
+      },
+      {
+        "date": "2026-12-27",
+        "contributionCount": 4,
+        "weekday": 0
       }
     ],
     "languageWeights": [
@@ -2072,7 +2067,7 @@
         ]
       },
       {
-        "weight": 201,
+        "weight": 197,
         "edges": [
           {
             "size": 193416,
@@ -2101,10 +2096,10 @@
         ]
       },
       {
-        "weight": 170,
+        "weight": 172,
         "edges": [
           {
-            "size": 1841156,
+            "size": 1999917,
             "node": {
               "name": "TypeScript"
             }
@@ -2188,28 +2183,28 @@
         ]
       },
       {
-        "weight": 122,
+        "weight": 128,
         "edges": [
           {
-            "size": 123754,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 75686,
+            "size": 510121,
             "node": {
               "name": "Rust"
             }
           },
           {
-            "size": 5111,
+            "size": 128585,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 7881,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 1849,
+            "size": 4284,
             "node": {
               "name": "NSIS"
             }
@@ -2383,18 +2378,18 @@
         ]
       },
       {
-        "weight": 14,
+        "weight": 19,
         "edges": [
           {
-            "size": 22592,
+            "size": 25120,
             "node": {
-              "name": "TypeScript"
+              "name": "Astro"
             }
           },
           {
-            "size": 21549,
+            "size": 22962,
             "node": {
-              "name": "Astro"
+              "name": "TypeScript"
             }
           },
           {
@@ -2404,9 +2399,15 @@
             }
           },
           {
-            "size": 277,
+            "size": 943,
             "node": {
               "name": "JavaScript"
+            }
+          },
+          {
+            "size": 53,
+            "node": {
+              "name": "HTML"
             }
           }
         ]
@@ -2495,17 +2496,6 @@
         "weight": 5,
         "edges": [
           {
-            "size": 8087,
-            "node": {
-              "name": "Go"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 5,
-        "edges": [
-          {
             "size": 18012,
             "node": {
               "name": "TypeScript"
@@ -2521,6 +2511,17 @@
             "size": 465,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 8087,
+            "node": {
+              "name": "Go"
             }
           }
         ]
@@ -2638,9 +2639,9 @@
         "weight": 2,
         "edges": [
           {
-            "size": 50862,
+            "size": 1243,
             "node": {
-              "name": "Java"
+              "name": "Rust"
             }
           }
         ]
@@ -2649,9 +2650,20 @@
         "weight": 2,
         "edges": [
           {
-            "size": 1243,
+            "size": 50862,
             "node": {
-              "name": "Rust"
+              "name": "Java"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2816,
+            "node": {
+              "name": "TypeScript"
             }
           }
         ]
@@ -2678,17 +2690,6 @@
             }
           }
         ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 2816,
-            "node": {
-              "name": "TypeScript"
-            }
-          }
-        ]
       }
     ]
   },
@@ -2703,25 +2704,25 @@
         "weight": 1,
         "edges": [
           {
-            "size": 123754,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 75686,
+            "size": 510121,
             "node": {
               "name": "Rust"
             }
           },
           {
-            "size": 5111,
+            "size": 128585,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 7881,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 1849,
+            "size": 4284,
             "node": {
               "name": "NSIS"
             }
@@ -3203,15 +3204,15 @@
         "weight": 1,
         "edges": [
           {
-            "size": 22592,
+            "size": 25120,
             "node": {
-              "name": "TypeScript"
+              "name": "Astro"
             }
           },
           {
-            "size": 21549,
+            "size": 22962,
             "node": {
-              "name": "Astro"
+              "name": "TypeScript"
             }
           },
           {
@@ -3221,9 +3222,15 @@
             }
           },
           {
-            "size": 277,
+            "size": 943,
             "node": {
               "name": "JavaScript"
+            }
+          },
+          {
+            "size": 53,
+            "node": {
+              "name": "HTML"
             }
           }
         ]
@@ -3255,12 +3262,20 @@
   },
   "recentRepos": [
     {
+      "name": "sites",
+      "url": "https://github.com/quddus-larik/sites",
+      "description": "simple sites",
+      "language": "Astro",
+      "stars": 0,
+      "pushedAt": "2026-12-27"
+    },
+    {
       "name": "quddus-larik",
       "url": "https://github.com/quddus-larik/quddus-larik",
       "description": "About tech stack and bio",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-25"
+      "pushedAt": "2026-12-26"
     },
     {
       "name": "DirFlow",
@@ -3269,14 +3284,6 @@
       "language": "TypeScript",
       "stars": 1,
       "pushedAt": "2026-12-24"
-    },
-    {
-      "name": "sites",
-      "url": "https://github.com/quddus-larik/sites",
-      "description": "simple sites",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-14"
     },
     {
       "name": "simple-backend",
@@ -3307,8 +3314,8 @@
     "quddus-larik/WinCipher": {
       "stars": 5,
       "forks": 0,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-14T14:19:44Z"
+      "language": "Rust",
+      "pushedAt": "2026-12-27T06:06:49Z"
     },
     "quddus-larik/tiny-ground": {
       "stars": 0,
