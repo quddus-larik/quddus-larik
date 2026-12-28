@@ -160,16 +160,16 @@
   "followers": 41,
   "following": 30,
   "allTime": {
-    "contributions": 2347,
-    "commits": 4018,
+    "contributions": 2345,
+    "commits": 4016,
     "prs": 197,
     "issues": 80,
     "reviews": 20,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2087,
-    "commits": 1911,
+    "contributions": 2085,
+    "commits": 1909,
     "prs": 99,
     "issues": 39,
     "reviews": 11,
@@ -1999,6 +1999,11 @@
         "date": "2026-12-27",
         "contributionCount": 5,
         "weekday": 0
+      },
+      {
+        "date": "2026-12-28",
+        "contributionCount": 0,
+        "weekday": 1
       }
     ],
     "languageWeights": [
@@ -2067,7 +2072,7 @@
         ]
       },
       {
-        "weight": 197,
+        "weight": 195,
         "edges": [
           {
             "size": 193416,
