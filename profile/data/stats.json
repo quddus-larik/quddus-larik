@@ -154,32 +154,27 @@
     "name": "quddus-larik",
     "url": "https://github.com/quddus-larik/quddus-larik",
     "description": "About tech stack and bio",
-    "pushedAt": "2026-12-28"
+    "pushedAt": "2026-12-29"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 41,
   "following": 30,
   "allTime": {
     "contributions": 2346,
-    "commits": 4017,
+    "commits": 4013,
     "prs": 197,
-    "issues": 80,
+    "issues": 79,
     "reviews": 20,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2086,
-    "commits": 1910,
+    "contributions": 2081,
+    "commits": 1906,
     "prs": 99,
-    "issues": 39,
+    "issues": 38,
     "reviews": 11,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-29",
-        "contributionCount": 5,
-        "weekday": 1
-      },
       {
         "date": "2025-12-30",
         "contributionCount": 29,
@@ -2004,6 +1999,11 @@
         "date": "2026-12-29",
         "contributionCount": 0,
         "weekday": 2
+      },
+      {
+        "date": "2026-12-30",
+        "contributionCount": 0,
+        "weekday": 3
       }
     ],
     "languageWeights": [
@@ -2165,7 +2165,7 @@
         ]
       },
       {
-        "weight": 150,
+        "weight": 148,
         "edges": [
           {
             "size": 86882,
@@ -2470,7 +2470,7 @@
         ]
       },
       {
-        "weight": 11,
+        "weight": 9,
         "edges": [
           {
             "size": 183,
@@ -2622,7 +2622,7 @@
         "weight": 3,
         "edges": [
           {
-            "size": 79004,
+            "size": 79689,
             "node": {
               "name": "Python"
             }
@@ -3272,7 +3272,7 @@
       "description": "About tech stack and bio",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-28"
+      "pushedAt": "2026-12-29"
     },
     {
       "name": "sites",
