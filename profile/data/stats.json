@@ -7,7 +7,7 @@
     },
     {
       "year": 2024,
-      "count": 34
+      "count": 28
     },
     {
       "year": 2025,
@@ -19,7 +19,7 @@
     },
     {
       "year": 2027,
-      "count": 0
+      "count": 24
     }
   ],
   "oss": {
@@ -155,35 +155,30 @@
     ]
   },
   "latestRepo": {
-    "name": "quddus-larik",
-    "url": "https://github.com/quddus-larik/quddus-larik",
-    "description": "About tech stack and bio",
-    "pushedAt": "2026-12-31"
+    "name": "alaat",
+    "url": "https://github.com/quddus-larik/alaat",
+    "description": "Widgets launcher for Windows desktop that always on background wallpaper.",
+    "pushedAt": "2027-01-02"
   },
   "createdAt": "2023-12-24T16:32:35Z",
   "followers": 40,
   "following": 31,
   "allTime": {
-    "contributions": 2367,
-    "commits": 3999,
-    "prs": 193,
+    "contributions": 2385,
+    "commits": 4015,
+    "prs": 194,
     "issues": 79,
     "reviews": 20,
     "restricted": 0
   },
   "recent": {
-    "contributions": 2063,
-    "commits": 1892,
-    "prs": 95,
+    "contributions": 2085,
+    "commits": 1912,
+    "prs": 96,
     "issues": 38,
     "reviews": 11,
     "restricted": 0,
     "days": [
-      {
-        "date": "2026-01-01",
-        "contributionCount": 2,
-        "weekday": 4
-      },
       {
         "date": "2026-01-02",
         "contributionCount": 0,
@@ -2006,8 +2001,13 @@
       },
       {
         "date": "2027-01-01",
-        "contributionCount": 0,
+        "contributionCount": 10,
         "weekday": 5
+      },
+      {
+        "date": "2027-01-02",
+        "contributionCount": 14,
+        "weekday": 6
       }
     ],
     "languageWeights": [
@@ -2204,7 +2204,7 @@
         ]
       },
       {
-        "weight": 125,
+        "weight": 124,
         "edges": [
           {
             "size": 86882,
@@ -2299,6 +2299,17 @@
         "weight": 45,
         "edges": [
           {
+            "size": 2060,
+            "node": {
+              "name": "TypeScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 45,
+        "edges": [
+          {
             "size": 6723,
             "node": {
               "name": "TypeScript"
@@ -2308,17 +2319,6 @@
             "size": 899,
             "node": {
               "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 45,
-        "edges": [
-          {
-            "size": 2060,
-            "node": {
-              "name": "TypeScript"
             }
           }
         ]
@@ -2387,16 +2387,16 @@
         ]
       },
       {
-        "weight": 19,
+        "weight": 24,
         "edges": [
           {
-            "size": 25120,
+            "size": 28679,
             "node": {
               "name": "Astro"
             }
           },
           {
-            "size": 22962,
+            "size": 22950,
             "node": {
               "name": "TypeScript"
             }
@@ -2408,7 +2408,7 @@
             }
           },
           {
-            "size": 943,
+            "size": 1318,
             "node": {
               "name": "JavaScript"
             }
@@ -2417,6 +2417,17 @@
             "size": 53,
             "node": {
               "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 17,
+        "edges": [
+          {
+            "size": 286632,
+            "node": {
+              "name": "Rust"
             }
           }
         ]
@@ -2516,17 +2527,6 @@
         "weight": 5,
         "edges": [
           {
-            "size": 8087,
-            "node": {
-              "name": "Go"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 5,
-        "edges": [
-          {
             "size": 18012,
             "node": {
               "name": "TypeScript"
@@ -2542,6 +2542,17 @@
             "size": 465,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 8087,
+            "node": {
+              "name": "Go"
             }
           }
         ]
@@ -2571,29 +2582,6 @@
             "size": 355,
             "node": {
               "name": "CSS"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 4,
-        "edges": [
-          {
-            "size": 318864,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 4605,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 81,
-            "node": {
-              "name": "JavaScript"
             }
           }
         ]
@@ -2656,6 +2644,29 @@
         ]
       },
       {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 318864,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4605,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 81,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
         "weight": 2,
         "edges": [
           {
@@ -2703,9 +2714,9 @@
     ]
   },
   "repos": {
-    "total": 34,
-    "public": 25,
-    "private": 9,
+    "total": 33,
+    "public": 26,
+    "private": 7,
     "stars": 13,
     "forks": 1,
     "publicLanguages": [
@@ -2873,6 +2884,17 @@
             "size": 2482,
             "node": {
               "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 286632,
+            "node": {
+              "name": "Rust"
             }
           }
         ]
@@ -3179,29 +3201,6 @@
         "weight": 1,
         "edges": [
           {
-            "size": 2262,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 2060,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 1004,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
             "size": 108498,
             "node": {
               "name": "JavaScript"
@@ -3213,13 +3212,13 @@
         "weight": 1,
         "edges": [
           {
-            "size": 25120,
+            "size": 28679,
             "node": {
               "name": "Astro"
             }
           },
           {
-            "size": 22962,
+            "size": 22950,
             "node": {
               "name": "TypeScript"
             }
@@ -3231,7 +3230,7 @@
             }
           },
           {
-            "size": 943,
+            "size": 1318,
             "node": {
               "name": "JavaScript"
             }
@@ -3266,17 +3265,40 @@
             }
           }
         ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4363,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1489,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 461,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       }
     ]
   },
   "recentRepos": [
     {
-      "name": "quddus-larik",
-      "url": "https://github.com/quddus-larik/quddus-larik",
-      "description": "About tech stack and bio",
-      "language": "JavaScript",
+      "name": "alaat",
+      "url": "https://github.com/quddus-larik/alaat",
+      "description": "Widgets launcher for Windows desktop that always on background wallpaper.",
+      "language": "Rust",
       "stars": 0,
-      "pushedAt": "2026-12-31"
+      "pushedAt": "2027-01-02"
     },
     {
       "name": "sites",
@@ -3284,7 +3306,15 @@
       "description": "simple sites",
       "language": "Astro",
       "stars": 0,
-      "pushedAt": "2026-12-27"
+      "pushedAt": "2027-01-01"
+    },
+    {
+      "name": "quddus-larik",
+      "url": "https://github.com/quddus-larik/quddus-larik",
+      "description": "About tech stack and bio",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2027-01-01"
     },
     {
       "name": "simple-backend",
@@ -3309,14 +3339,6 @@
       "language": "CSS",
       "stars": 0,
       "pushedAt": "2026-10-16"
-    },
-    {
-      "name": "inim",
-      "url": "https://github.com/quddus-larik/inim",
-      "description": "A personal GitHub AI assistant that lets you search about your repositories in natural language and manage hundreds of them with AI-powered support. (previously oneRepo) UNDER DEVELOPMENT!",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-10-05"
     }
   ],
   "projects": {
@@ -3324,7 +3346,7 @@
       "stars": 5,
       "forks": 0,
       "language": "Rust",
-      "pushedAt": "2026-12-27T06:06:49Z"
+      "pushedAt": "2027-01-01T10:49:56Z"
     },
     "quddus-larik/tiny-ground": {
       "stars": 0,
